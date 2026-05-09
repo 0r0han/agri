@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Farming Guides</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+.hero{
+  background:#2e7d32; /* solid green */
+  color:white;
+  padding:80px 0;
+}
+.card img{
+  height:200px;
+  object-fit:cover;
+}
+.guide{display:flex;}
+.card{height:100%;display:flex;flex-direction:column;}
+.card-body{flex-grow:1;}
+</style>
+</head>
+
+<body class="bg-light">
+
+<!-- HERO -->
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="fw-bold">🌱 Smart Farming Guides</h1>
+    <p>Learn modern farming techniques & grow better crops</p>
+  </div>
+</section>
+
+<div class="container my-5">
+
+<h2 class="text-center mb-4">Farming Guides</h2>
+
+<!-- FILTER -->
+<div class="text-center mb-4">
+  <button class="btn btn-success btn-sm" onclick="filterGuide('all')">All</button>
+  <button class="btn btn-outline-success btn-sm" onclick="filterGuide('crop')">Crop</button>
+  <button class="btn btn-outline-success btn-sm" onclick="filterGuide('season')">Season</button>
+  <button class="btn btn-outline-success btn-sm" onclick="filterGuide('method')">Method</button>
+</div>
+
+<div class="row g-4 align-items-stretch">
+
+<!-- CARD -->
+<div class="col-md-4 guide crop">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1536657464919-892534f60d6e" class="card-img-top">
+<div class="card-body">
+<span class="badge bg-success">Crop</span>
+<h5 class="mt-2">Rice Farming</h5>
+<p>Step by step rice cultivation process.</p>
+<ul>
+<li>Land preparation</li>
+<li>Seed selection</li>
+<li>Water management</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 guide season">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1485637701894-09ad422f6de6" class="card-img-top">
+<div class="card-body">
+<span class="badge bg-primary">Season</span>
+<h5 class="mt-2">Winter Vegetables</h5>
+<p>Best vegetables to grow in winter.</p>
+<ul>
+<li>Carrot & cabbage</li>
+<li>Soil fertilizing</li>
+<li>Pest control</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 guide method">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" class="card-img-top">
+<div class="card-body">
+<span class="badge bg-warning text-dark">Method</span>
+<h5 class="mt-2">Organic Farming</h5>
+<p>Grow crops without chemicals.</p>
+<ul>
+<li>Natural fertilizers</li>
+<li>Composting</li>
+<li>Eco pest control</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 guide method">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3" class="card-img-top">
+<div class="card-body">
+<span class="badge bg-warning text-dark">Method</span>
+<h5 class="mt-2">Hydroponic Farming</h5>
+<p>Soil-less modern farming system.</p>
+<ul>
+<li>Water nutrients</li>
+<li>Indoor farming</li>
+<li>Fast growth</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 guide season">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf" class="card-img-top">
+<div class="card-body">
+<span class="badge bg-primary">Season</span>
+<h5 class="mt-2">Summer Crops</h5>
+<p>Grow crops in hot weather.</p>
+<ul>
+<li>Irrigation tips</li>
+<li>Heat protection</li>
+<li>Best summer crops</li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+function filterGuide(category){
+let guides=document.querySelectorAll(".guide");
+guides.forEach(card=>{
+if(category=="all"){
+card.style.display="block";
+}else{
+card.classList.contains(category)
+? card.style.display="block"
+: card.style.display="none";
+}
+});
+}
+</script>
+
+</body>
+</html>
